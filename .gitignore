@@ -5,3 +5,4 @@ QuickHub/groups.json
 *.tmp
 Thumbs.db
 .git_upload/
+dist/
