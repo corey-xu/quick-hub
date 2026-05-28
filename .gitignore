@@ -1,0 +1,7 @@
+QuickHub/groups.json
+*.log
+*.bak
+*.bak_*
+*.tmp
+Thumbs.db
+.git_upload/

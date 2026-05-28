@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "id": "example-notepad",
+      "name": "示例程序组",
+      "buttonColor": "#DDEEFF",
+      "delayReminder": false,
+      "displayArea": "top",
+      "items": [
+        {
+          "name": "记事本",
+          "target": "notepad.exe",
+          "arguments": "",
+          "delaySeconds": 0
+        }
+      ]
+    },
+    {
+      "id": "example-lock",
+      "name": "锁屏示例",
+      "buttonColor": "#FFF3C4",
+      "delayReminder": true,
+      "displayArea": "bottom",
+      "items": [
+        {
+          "name": "锁屏",
+          "target": "rundll32.exe",
+          "arguments": "user32.dll,LockWorkStation",
+          "delaySeconds": 0
+        }
+      ]
+    }
+  ]
+}
